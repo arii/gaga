@@ -1,3 +1,5 @@
+> **Historical repository.** Last code change February 2019. Kept for reference only and not maintained. The build needs ROS, a PR2 setup and two submodules on `github.mit.edu`, so the steps below may no longer work.
+
 This folder is a **catkin_workspace**.
 
 
